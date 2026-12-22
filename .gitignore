@@ -1,0 +1,14 @@
+# 本地学习数据库（内含个人进度、标记本与 API Key，切勿上传！）
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# 音频与 Python 缓存
+audio_cache/
+__pycache__/
+*.pyc
+*.pyo
+
+# 导出笔记
+我的标记生词本.md
