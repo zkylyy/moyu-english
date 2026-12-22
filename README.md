@@ -24,7 +24,7 @@
 ## 快速启动
 
 1. 环境要求：Windows 10/11 + Python 3.8+（需包含 `tkinter`）。
-2. 双击 `启动ToastFish_Plus.bat` 即可无黑框启动。
+2. 双击 `start.bat` 即可无黑框启动。
 3. （可选）如需使用雅思 / 四六级 / 托福 / 考研大词库，请确保原版 ToastFish 词库位于 `D:\单词\Resources\inami.db`（或修改 `srs_engine.py` 中的 `ORIGINAL_DB_PATH`）。即使没有 `inami.db`，内置的 **短句跟读模式** 也可直接使用。
 4. （可选）在主窗口点击 **✨ AI 设置**，填入你自己的 Gemini / DeepSeek / OpenAI API Key。
 
